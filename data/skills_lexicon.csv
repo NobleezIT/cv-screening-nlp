@@ -1,0 +1,238 @@
+skill,source,n_words,aliases
+account management,jd,2,client account management; key account management; managing accounts
+account opening,jd,2,new accounts; open accounts; opening accounts
+accounting,curated,1,financial accounting
+accounting software,jd,2,accounting systems; oracle financials; peachtree; quickbooks; sage; sap
+accounting standards,jd,2,gaap; ifrs; us gaap
+accounts payable,jd,2,payables; supplier payments; vendor payments
+accounts receivable,jd,2,customer invoicing; receivables
+administrative support,curated,2,administrative duties; office administration
+agile,jd,1,agile methodologies; kanban; scrum; sprint planning
+agronomy,curated,1,
+air traffic control,curated,3,
+aircraft maintenance,curated,2,aviation maintenance
+analytics,jd,1,digital analytics; social media analytics; web analytics
+angular,curated,1,angularjs
+animation,curated,1,
+anti money laundering,jd,3,aml; money laundering
+audience engagement,jd,2,community engagement; community management; user engagement
+audit,jd,1,auditing; audits; external audit; internal audit
+autocad,jd,1,auto cad
+bank reconciliation,jd,2,account reconciliation; bank reconciliations; reconciliations; reconciling accounts
+benefits administration,jd,2,benefits enrollment; benefits management; employee benefits
+bookkeeping,jd,1,book keeping; bookkeeper
+brand voice,jd,2,brand identity; brand messaging; brand tone
+branding,curated,1,brand development; brand strategy
+budgeting,jd,1,budget; budget management; budget preparation; budgets
+business development,curated,2,
+c#,curated,1,c sharp
+c++,curated,1,
+cad,jd,1,cad design; cad drawings; computer aided design
+call center,curated,2,call centre; inbound calls; outbound calls
+campaign management,jd,2,campaign execution; campaign planning; managing campaigns; marketing campaigns
+care planning,jd,2,care plan; care plans; nursing care plans; treatment planning
+cash handling,jd,2,cash management; cash transactions; handling cash
+catering,curated,1,
+classroom management,jd,2,behavior management; behaviour management; classroom discipline
+clinical assessment,jd,2,health assessment; nursing assessment; patient assessment; physical assessment
+close deals,jd,2,closed deals; closing deals; closing sales; deal closing
+cloud computing,jd,2,amazon web services; aws; azure; cloud infrastructure; cloud platforms; gcp; google cloud; microsoft azure
+cnc,curated,1,cnc machining
+coaching,curated,1,
+cold calling,jd,2,cold call; cold calls
+communication,curated,1,communication skills; verbal communication; written communication
+compliance,jd,1,compliance monitoring; regulatory compliance
+confidentiality,jd,1,confidential information; maintaining confidentiality
+conflict resolution,curated,2,
+construction management,curated,2,site management; site supervision
+content calendar,jd,2,content calendars; content planning; editorial calendar
+content creation,jd,2,content development; content marketing; content writing; creating content
+contract drafting,curated,2,contract law; contract review; drafting contracts
+copywriting,jd,1,copy writing; copywriter; copywriting skills
+corporate law,curated,2,
+cost analysis,jd,2,cost benefit analysis; cost reduction analysis
+counseling,curated,1,counselling
+cpr,curated,1,basic life support; bls; cardiopulmonary resuscitation
+credit analysis,jd,2,credit assessment; credit evaluation; credit risk analysis; credit underwriting
+credit control,curated,2,
+crm,jd,1,crm software; crm systems; customer relationship management; hubspot; salesforce
+crop production,curated,2,crop management; farm management
+css,curated,1,css3
+curriculum development,jd,2,curriculum; curriculum design; curriculum planning
+customer relationship management,jd,3,
+customer service,jd,2,client service; client services; customer care; customer support
+cyber security,curated,2,cybersecurity; information security; network security
+data analysis,jd,2,analysing data; analyzing data; data analytics
+data entry,curated,2,
+data science,curated,2,
+data warehousing,curated,2,etl
+database design,jd,2,data modeling; data modelling; database administration; database development; database management; relational databases
+debugging,jd,1,bug fixing; debug
+deep learning,curated,2,
+devops,curated,1,ci cd; continuous integration
+differentiated instruction,jd,2,differentiated learning; differentiation
+django,curated,1,
+docker,curated,1,
+early childhood education,curated,3,
+educational technology,jd,2,edtech; instructional technology; technology integration
+electrical installation,curated,2,electrical systems; electrical wiring
+email marketing,jd,2,email campaign; email campaigns; mailchimp; newsletters
+emergency response,jd,2,emergency care; emergency medical; emergency situations
+employee records,jd,2,employee files; hr records; personnel files; personnel records
+employee relations,jd,2,employee engagement; labor relations; labour relations
+estimating,curated,1,cost estimating; quantity surveying
+event planning,curated,2,event coordination; event management
+excel,jd,1,advanced excel; microsoft excel; ms excel; spreadsheets
+fashion design,curated,2,
+feedback,jd,1,constructive feedback; providing feedback
+financial modelling,jd,2,financial model; financial modeling; financial models
+financial planning,curated,2,financial planning and analysis; fp a
+financial reporting,jd,2,financial reports; management reporting
+financial statements,jd,2,balance sheet; financial statement; income statement; profit and loss
+flask,curated,1,
+flight operations,curated,2,flight planning
+food preparation,curated,2,cooking; culinary; food production
+food safety,curated,2,food handling; haccp; sanitation
+forecasting,jd,1,financial forecasting; forecasts
+general ledger,jd,2,general ledgers; gl; ledger accounts
+git,jd,1,bitbucket; github; gitlab
+google analytics,jd,2,ga4
+graphic design,jd,2,adobe creative suite; creative suite; graphic designer; visual design
+group fitness,curated,2,fitness classes; group exercise
+health education,jd,2,patient education
+hr policies,jd,2,hr policy; human resources policies; policy development
+html,curated,1,html5
+human resource information system,jd,4,hr information system; hris; hrms
+hvac,curated,1,
+illustration,curated,1,
+illustrator,curated,1,adobe illustrator
+indesign,curated,1,adobe indesign
+infection control,jd,2,infection prevention
+insurance,curated,1,
+internal controls,jd,2,internal control; sarbanes oxley; sox
+interviewing,jd,1,conducting interviews; interview process
+inventory management,curated,2,inventory control
+investment analysis,jd,2,equity research; investment research; portfolio analysis
+invoicing,curated,1,billing
+irrigation,curated,1,
+it support,curated,2,desktop support; help desk; technical support
+java,jd,1,
+javascript,jd,1,ecmascript; java script; js
+kitchen management,curated,2,kitchen operations
+kubernetes,curated,1,
+kyc,jd,1,customer due diligence; know your customer
+labour law,jd,2,employment law; employment legislation; labor law; labor laws
+lead generation,jd,2,generate leads; generating leads; lead gen
+leadership,curated,1,leading teams; team leadership
+legal advice,curated,2,legal advisory; legal counsel
+legal research,curated,2,case law research
+lesson planning,jd,2,lesson design; lesson plan; lesson plans; lesson preparation
+linux,curated,1,unix
+litigation,curated,1,
+livestock management,curated,2,animal husbandry
+loan processing,jd,2,loan origination; loan underwriting; loans processing; processing loans
+machine learning,curated,2,ml
+manufacturing processes,jd,2,manufacturing; manufacturing process
+market research,jd,2,market analysis; marketing research
+marketing,curated,1,marketing strategy
+mathematics,jd,1,algebra; calculus; geometry; math; maths
+mechanical design,jd,2,machine design; mechanical engineering design
+medication administration,jd,2,administer medication; administered medication; administering medications; medication management
+mentoring,jd,1,mentor; mentorship
+menu planning,curated,2,menu design; menu development
+merchandising,curated,1,visual merchandising
+microsoft office,curated,2,microsoft office suite; microsoft word; ms office; ms word; outlook
+mobile development,curated,2,android development; ios development; mobile applications
+month end close,jd,3,month end; month end closing; period end close; year end close
+natural language processing,curated,3,nlp
+negotiation,jd,1,contract negotiation; negotiating; negotiations
+networking,curated,1,computer networking; network administration; tcp ip
+node js,curated,2,nodejs
+nutrition,curated,1,dietary planning; nutrition counseling
+onboarding,jd,1,employee orientation; new hire orientation
+parent communication,jd,2,parent conferences; parent teacher communication; parent teacher conferences
+passenger service,curated,2,passenger handling
+patient care,jd,2,bedside care; care of patients; direct patient care; patient centered care
+patient records,jd,2,charting; ehr; electronic health records; emr; medical records; patient charts; patient documentation
+patient safety,jd,2,
+pattern making,curated,2,
+payroll,jd,1,payroll administration; payroll processing
+performance management,jd,2,performance appraisal; performance evaluation; performance reviews
+personal training,curated,2,exercise programming; fitness training; strength training
+pharmacy,curated,1,dispensing medication
+phlebotomy,curated,1,
+photography,curated,1,
+photoshop,curated,1,adobe photoshop
+php,curated,1,
+physical therapy,curated,2,physiotherapy
+plc,curated,1,programmable logic controllers
+point of sale,curated,3,
+power bi,curated,2,powerbi
+present products,jd,2,presenting products; product demonstrations; product demos; product presentations
+presentations,jd,1,microsoft powerpoint; ms powerpoint; powerpoint; presentation
+preventive maintenance,jd,2,planned maintenance; preventative maintenance; routine maintenance
+problem solving,jd,2,problem solver
+procurement,curated,1,purchasing; sourcing; vendor management
+project management,jd,2,managing projects; project coordination; project planning
+property management,curated,2,
+prospecting,jd,1,prospects; sales prospecting
+public relations,curated,2,media relations; press releases
+public speaking,curated,2,
+python,jd,1,python programming
+quality control,jd,2,qc; quality inspection
+react,curated,1,react js; reactjs
+real estate,curated,2,
+recruitment,jd,1,candidate sourcing; recruiting; talent acquisition
+relationship management,jd,2,client relationship management; client relationships; relationship building
+reports,jd,1,report writing; reporting
+rest api,jd,2,api development; restful api; restful web services; web api
+retail banking,jd,2,branch banking; consumer banking; personal banking
+risk assessment,jd,2,risk analysis; risk evaluation; risk management
+root cause analysis,jd,3,rca; root cause
+ruby,curated,1,ruby on rails
+safety regulations,jd,2,health and safety; osha; safety compliance; safety standards
+sales,jd,1,selling
+sales forecasts,jd,2,sales forecasting; sales projections
+sales targets,jd,2,quota attainment; sales goals; sales objectives; sales quota; sales quotas
+scheduling,curated,1,calendar management
+seo,jd,1,search engine optimisation; search engine optimization
+sewing,curated,1,
+six sigma,curated,2,lean six sigma
+social media management,jd,3,social media; social media marketing; social media platforms; social media strategy
+social work,curated,2,
+software development,jd,2,application development; software design; software developer; software engineering
+solidworks,jd,1,solid works
+special education,curated,2,special needs
+sql,jd,1,mysql; pl sql; postgres; postgresql; sql server; t sql
+statistics,curated,1,statistical analysis
+strategic planning,curated,2,
+student assessment,jd,2,assessment of students; grading; student assessments; student evaluation
+supply chain,curated,2,logistics; supply chain management
+surveying,curated,1,
+system administration,curated,2,server administration; systems administration
+tableau,curated,1,
+tax,jd,1,tax compliance; tax preparation; tax returns; taxation
+teaching,jd,1,classroom instruction; instruction
+teamwork,jd,1,collaboration; collaborative; team player; team work
+technical drawings,jd,2,blueprint reading; blueprints; engineering drawings; technical drawing
+telemarketing,curated,1,
+testing,jd,1,automated testing; qa testing; software testing; test automation; test cases; unit testing
+textile,curated,1,fabrics
+time management,curated,2,
+training,curated,1,employee training; staff training
+training and development,jd,3,learning and development; staff development; training development
+transaction processing,jd,2,processing transactions; transactions processing
+translation,curated,1,
+troubleshooting,jd,1,trouble shooting; troubleshoot
+tutoring,curated,1,private tutoring
+typescript,curated,1,
+typography,curated,1,
+ui ux,curated,2,ui ux design; user experience; user interface design
+variance analysis,jd,2,variance reporting; variance reports
+vehicle maintenance,curated,2,automotive diagnostics; automotive repair
+version control,jd,2,source control; subversion; svn
+video editing,jd,2,final cut; premiere pro; video editor; video production
+vital signs,jd,2,monitoring vital signs; vitals
+web development,jd,2,front end development; frontend development; full stack development; web application development; web applications; web design; web developer
+welding,curated,1,
+wound care,jd,2,dressing changes; wound dressing; wound management

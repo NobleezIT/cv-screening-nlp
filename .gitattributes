@@ -1,0 +1,7 @@
+*.pdf binary
+*.docx binary
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+*.toml text eol=lf
